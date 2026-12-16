@@ -28,11 +28,11 @@ Through technical deep-dives, framework breakdowns, and the occasional "our Clou
 ## My Technical Post 
 
 <!-- BLOG-POST-LIST:START -->
+- [Why Cryptographic Proof and Metric Alignment Are Essential for Award Dossiers and AI Search…](https://medium.com/@md.abir1203/why-cryptographic-proof-and-metric-alignment-are-essential-for-award-dossiers-and-ai-search-7f27cbf19496?source=rss-b62bf3bb75c7------2)
 - [How Do You Measure the Economic Value of Any Product, Workflow, or Monetary System?](https://medium.com/@md.abir1203/how-do-you-measure-the-economic-value-of-any-product-workflow-or-monetary-system-8116e867ea1e?source=rss-b62bf3bb75c7------2)
 - [Dynamic vs. Personalized vs. Surveillance Pricing: How Algorithms Decide What You Pay](https://medium.com/@md.abir1203/dynamic-vs-personalized-vs-surveillance-pricing-how-algorithms-decide-what-you-pay-ff8a5e033d04?source=rss-b62bf3bb75c7------2)
 - [The Graph Is the Memory: What It Costs, What It Returns](https://medium.com/@md.abir1203/the-graph-is-the-memory-what-it-costs-what-it-returns-7fade394a723?source=rss-b62bf3bb75c7------2)
 - [Why I Stopped Animating Mobile Hero Text Top-to-Bottom](https://medium.com/@md.abir1203/why-i-stopped-animating-mobile-hero-text-top-to-bottom-a61f198e0154?source=rss-b62bf3bb75c7------2)
-- [Why You Shouldn’t Upload the Same Video Twice on YouTube &lpar;And How to Distribute Without Splitting…](https://medium.com/@md.abir1203/why-you-shouldnt-upload-the-same-video-twice-on-youtube-and-how-to-distribute-without-splitting-18693058c3a0?source=rss-b62bf3bb75c7------2)
 <!-- BLOG-POST-LIST:END -->
 
 
